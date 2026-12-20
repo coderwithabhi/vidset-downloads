@@ -1,6 +1,0 @@
-{
-  "name": "Vidset",
-  "description": "Vidset Video Downloader — on-device YouTube, Instagram & Facebook downloader with yt-dlp, FFmpeg, aria2c, Media3 Transformer, and ExoPlayer.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
